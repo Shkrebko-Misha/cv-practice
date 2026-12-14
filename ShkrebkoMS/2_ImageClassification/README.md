@@ -119,7 +119,7 @@ Accuracy — доля правильно классифицированных и
 python main.py predict -m models/efficientnet_b0.joblib -i examples/photo.jpg -s results
 ```
 
-![Чкаловская лестница и BoW-гистограмма](results/photo_with_histogram.png)
+![Чкаловская лестница и BoW-гистограмма](results/photo1_with_histogram.png)
 
 Предсказанный класс: `02_ChkalovStaircase`. На представленном примере встретилось 52 из 1000 визуальных слов. Ось X — номер слова, ось Y — доля дескрипторов. Для непустой гистограммы сумма долей равна единице. При указании `-s results` программа сохраняет отдельную гистограмму `photo_histogram.png` и совместную визуализацию `photo_with_histogram.png` (имена зависят от имени входного изображения).
 
